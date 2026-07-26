@@ -35,3 +35,11 @@ Reviewers running these notebooks locally must create a `config.py` file in the 
    ```bash
    git clone [https://github.com/rajkumarparihar/YR-Blue-Carbon-Model.git](https://github.com/rajkumarparihar/YR-Blue-Carbon-Model.git)
    cd YR-Blue-Carbon-Model
+
+## Team & Division of Labor
+Project YR-Blue is a joint initiative executed for the Carbon Reduction Challenge. The workload was divided to leverage specialized skill sets across data science and biological research:
+
+*   **Raj Kumar Parihar (Lead Data Architecture & Financial Modeling):** 
+    Authored the Python codebase, engineered the `osmnx` geospatial hazard pipelines, and developed the risk-adjusted Net Present Value (NPV) financial sensitivity models. 
+*   **Myles Dawson (Biological Thresholds & Project Synthesis):** 
+    Led the biological verification research, synthesized 50-year climate projections to establish thermal tolerance baselines, and managed primary project communications with the Yamaha Rightwaters sponsor team.
