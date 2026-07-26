@@ -1,0 +1,15 @@
+# Ignore sensitive configuration files containing exact coordinates
+config.py
+
+# Ignore Python environment and bytecode files
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
