@@ -10,6 +10,14 @@ The codebase provides a complete end-to-end evaluation tool: mapping physical co
 
 ## Repository Architecture
 
+Project_YR-Blue/
+│
+├── data/                  # Geospatial data, bathymetry, and financial NPV metrics
+├── notebooks/             # Python Jupyter notebooks (Suitability Engine, Financial NPV Profit Path & Simulator)
+├── README.md              # Project documentation
+├── requirements.txt       # Python package dependencies
+└── report.pdf             # Final project report
+
 The analysis is divided into three modular Jupyter Notebooks, focusing on distinct risk and operational factors:
 
 ### 1. `01_Geospatial_Suitability_Engine.ipynb`
@@ -36,10 +44,10 @@ Reviewers running these notebooks locally must create a `config.py` file in the 
    git clone [https://github.com/rajkumarparihar/YR-Blue-Carbon-Model.git](https://github.com/rajkumarparihar/YR-Blue-Carbon-Model.git)
    cd YR-Blue-Carbon-Model
 
-## Team & Division of Labor
-Project YR-Blue is a joint initiative executed for the Carbon Reduction Challenge. The workload was divided to leverage specialized skill sets across data science and biological research:
+## Author
 
-*   **Raj Kumar Parihar (Lead Data Architecture & Financial Modeling):** 
-    Authored the Python codebase, engineered the `osmnx` geospatial hazard pipelines, and developed the risk-adjusted Net Present Value (NPV) financial sensitivity models. 
-*   **Myles Dawson (Biological Thresholds & Project Synthesis):** 
-    Led the biological verification research, synthesized 50-year climate projections to establish thermal tolerance baselines, and managed primary project communications with the Yamaha Rightwaters sponsor team.
+*   **Raj Kumar Parihar** 
+    Gradute Student - MS in Analytics, Georgia Tech
+
+## Acknowledgement
+*  Special thanks to Joshua and the Yamaha Motor Corporation / Yamaha Rightwaters team for their industry guidance, transparency, and sponsorship, as well as the faculty and advisors at the Georgia Tech Ray C. Anderson Center for Sustainable Business for their ongoing support.    
