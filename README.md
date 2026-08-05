@@ -9,7 +9,7 @@ This repository contains the technical architecture for **Project YR-Blue: The S
 The codebase provides a complete end-to-end evaluation tool: mapping physical coastal hazards, projecting the Net Present Value (NPV) of Voluntary Carbon Market (VCM) offsets, and simulating the operational efficiency of Yamaha’s *Water Strider* surface vessel.
 
 ## Repository Architecture
-
+```text
 Project_YR-Blue/
 │
 ├── data/                  # Geospatial data, bathymetry, and financial NPV metrics
